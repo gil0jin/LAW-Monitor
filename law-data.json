@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-05T11:55:45+09:00",
+ "fetchedAt": "2026-12-06T11:23:05+09:00",
  "ok": true,
- "message": "",
+ "message": "30개 중 1개 조회 실패",
  "laws": {
   "산업안전보건법": {
    "name": "산업안전보건법",
@@ -512,5 +512,7 @@
    "changedAt": "2026-12-04"
   }
  },
- "errors": {}
+ "errors": {
+  "수도법 시행규칙": "<urlopen error timed out>"
+ }
 }
