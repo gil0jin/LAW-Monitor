@@ -1,26 +1,20 @@
 {
- "fetchedAt": "2026-12-07T11:35:58+09:00",
+ "fetchedAt": "2026-12-08T16:08:24+09:00",
  "ok": true,
- "message": "30개 중 3개 조회 실패",
+ "message": "30개 중 4개 조회 실패",
  "laws": {
   "산업안전보건법": {
    "name": "산업안전보건법",
-   "mst": "291447",
+   "mst": "285379",
    "lawId": "001766",
-   "ancYd": "20261027",
-   "ancNo": "22122",
-   "efYd": "20261027",
-   "kind": "일부개정",
+   "ancYd": "20260407",
+   "ancNo": "21534",
+   "efYd": "20261208",
+   "kind": "타법개정",
    "dept": "고용노동부",
    "lawType": "법률",
    "status": "현행",
    "upcoming": [
-    {
-     "ancYd": "20260407",
-     "ancNo": "21534",
-     "efYd": "20261208",
-     "kind": "타법개정"
-    },
     {
      "ancYd": "20260219",
      "ancNo": "21374",
@@ -51,7 +45,8 @@
      "efYd": "20271028",
      "kind": "일부개정"
     }
-   ]
+   ],
+   "changedAt": "2026-12-08"
   },
   "산업안전보건법 시행령": {
    "name": "산업안전보건법 시행령",
@@ -370,14 +365,7 @@
    "dept": "행정안전부",
    "lawType": "법률",
    "status": "현행",
-   "upcoming": [
-    {
-     "ancYd": "20261013",
-     "ancNo": "22058",
-     "efYd": "20270414",
-     "kind": "일부개정"
-    }
-   ]
+   "upcoming": []
   },
   "승강기 안전관리법 시행령": {
    "name": "승강기 안전관리법 시행령",
@@ -519,8 +507,9 @@
   }
  },
  "errors": {
-  "산업안전보건법": "<urlopen error [Errno -3] Temporary failure in name resolution>",
-  "중대재해 처벌 등에 관한 법률": "<urlopen error [Errno -3] Temporary failure in name resolution>",
-  "중대재해 처벌 등에 관한 법률 시행령": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  "산업안전보건법 시행령": "HTTP Error 404: Not Found",
+  "산업안전보건법 시행규칙": "HTTP Error 404: Not Found",
+  "산업안전보건기준에 관한 규칙": "HTTP Error 404: Not Found",
+  "수도법 시행규칙": "<urlopen error timed out>"
  }
 }
