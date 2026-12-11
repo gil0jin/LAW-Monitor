@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-10T18:45:01+09:00",
+ "fetchedAt": "2026-12-11T19:55:43+09:00",
  "ok": true,
- "message": "30개 중 2개 조회 실패",
+ "message": "",
  "laws": {
   "산업안전보건법": {
    "name": "산업안전보건법",
@@ -59,7 +59,14 @@
    "dept": "고용노동부",
    "lawType": "대통령령",
    "status": "현행",
-   "upcoming": [],
+   "upcoming": [
+    {
+     "ancYd": "20260728",
+     "ancNo": "36540",
+     "efYd": "20270101",
+     "kind": "일부개정"
+    }
+   ],
    "changedAt": "2026-12-09"
   },
   "산업안전보건법 시행규칙": {
@@ -490,8 +497,5 @@
    "changedAt": "2026-12-04"
   }
  },
- "errors": {
-  "산업안전보건법 시행규칙": "<urlopen error timed out>",
-  "공중위생관리법 시행규칙": "<urlopen error timed out>"
- }
+ "errors": {}
 }
