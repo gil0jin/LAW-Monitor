@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-12T20:12:12+09:00",
+ "fetchedAt": "2026-12-13T18:08:27+09:00",
  "ok": true,
- "message": "30개 중 3개 조회 실패",
+ "message": "",
  "laws": {
   "산업안전보건법": {
    "name": "산업안전보건법",
@@ -314,7 +314,14 @@
    "dept": "기후에너지환경부",
    "lawType": "법률",
    "status": "현행",
-   "upcoming": []
+   "upcoming": [
+    {
+     "ancYd": "20260707",
+     "ancNo": "21846",
+     "efYd": "20270108",
+     "kind": "일부개정"
+    }
+   ]
   },
   "실내공기질 관리법 시행령": {
    "name": "실내공기질 관리법 시행령",
@@ -490,9 +497,5 @@
    "changedAt": "2026-12-04"
   }
  },
- "errors": {
-  "수도법": "<urlopen error [Errno 111] Connection refused>",
-  "실내공기질 관리법 시행령": "<urlopen error timed out>",
-  "감염병의 예방 및 관리에 관한 법률": "<urlopen error timed out>"
- }
+ "errors": {}
 }
