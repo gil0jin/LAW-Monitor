@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-17T10:48:11+09:00",
- "ok": true,
- "message": "",
+ "fetchedAt": "2026-12-18T09:41:38+09:00",
+ "ok": false,
+ "message": "모든 법령 조회에 실패했습니다. 인증값과 API 신청 정보를 확인하세요.",
  "laws": {
   "산업안전보건법": {
    "name": "산업안전보건법",
@@ -497,5 +497,36 @@
    "changedAt": "2026-12-04"
   }
  },
- "errors": {}
+ "errors": {
+  "산업안전보건법": "<urlopen error timed out>",
+  "산업안전보건법 시행령": "<urlopen error timed out>",
+  "산업안전보건법 시행규칙": "<urlopen error timed out>",
+  "산업안전보건기준에 관한 규칙": "<urlopen error timed out>",
+  "중대재해 처벌 등에 관한 법률": "<urlopen error timed out>",
+  "중대재해 처벌 등에 관한 법률 시행령": "<urlopen error timed out>",
+  "화재의 예방 및 안전관리에 관한 법률": "<urlopen error timed out>",
+  "화재의 예방 및 안전관리에 관한 법률 시행령": "<urlopen error timed out>",
+  "화재의 예방 및 안전관리에 관한 법률 시행규칙": "<urlopen error timed out>",
+  "소방시설 설치 및 관리에 관한 법률": "<urlopen error timed out>",
+  "소방시설 설치 및 관리에 관한 법률 시행령": "<urlopen error timed out>",
+  "소방시설 설치 및 관리에 관한 법률 시행규칙": "<urlopen error timed out>",
+  "도시가스사업법": "<urlopen error timed out>",
+  "도시가스사업법 시행령": "<urlopen error timed out>",
+  "도시가스사업법 시행규칙": "<urlopen error timed out>",
+  "수도법": "<urlopen error timed out>",
+  "수도법 시행령": "<urlopen error timed out>",
+  "수도법 시행규칙": "<urlopen error timed out>",
+  "실내공기질 관리법": "<urlopen error timed out>",
+  "실내공기질 관리법 시행령": "<urlopen error timed out>",
+  "실내공기질 관리법 시행규칙": "<urlopen error timed out>",
+  "승강기 안전관리법": "<urlopen error timed out>",
+  "승강기 안전관리법 시행령": "<urlopen error timed out>",
+  "승강기 안전관리법 시행규칙": "<urlopen error timed out>",
+  "공중위생관리법": "<urlopen error timed out>",
+  "공중위생관리법 시행령": "<urlopen error timed out>",
+  "공중위생관리법 시행규칙": "<urlopen error timed out>",
+  "감염병의 예방 및 관리에 관한 법률": "<urlopen error timed out>",
+  "감염병의 예방 및 관리에 관한 법률 시행령": "<urlopen error timed out>",
+  "감염병의 예방 및 관리에 관한 법률 시행규칙": "<urlopen error timed out>"
+ }
 }
