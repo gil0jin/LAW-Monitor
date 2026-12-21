@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-20T08:54:13+09:00",
+ "fetchedAt": "2026-12-21T09:27:18+09:00",
  "ok": true,
- "message": "",
+ "message": "30개 중 3개 조회 실패",
  "laws": {
   "산업안전보건법": {
    "name": "산업안전보건법",
@@ -497,5 +497,9 @@
    "changedAt": "2026-12-04"
   }
  },
- "errors": {}
+ "errors": {
+  "중대재해 처벌 등에 관한 법률 시행령": "<urlopen error timed out>",
+  "실내공기질 관리법 시행규칙": "<urlopen error timed out>",
+  "승강기 안전관리법": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+ }
 }
