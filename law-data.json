@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2027-01-01T10:55:36+09:00",
+ "fetchedAt": "2027-01-02T10:59:50+09:00",
  "ok": true,
- "message": "30개 중 2개 조회 실패",
+ "message": "",
  "laws": {
   "산업안전보건법": {
    "name": "산업안전보건법",
@@ -239,24 +239,17 @@
   },
   "도시가스사업법": {
    "name": "도시가스사업법",
-   "mst": "286287",
+   "mst": "292925",
    "lawId": "001851",
-   "ancYd": "20260526",
-   "ancNo": "21682",
-   "efYd": "20261127",
-   "kind": "일부개정",
+   "ancYd": "20261222",
+   "ancNo": "22159",
+   "efYd": "20270101",
+   "kind": "타법개정",
    "dept": "산업통상부",
    "lawType": "법률",
    "status": "현행",
-   "upcoming": [
-    {
-     "ancYd": "20261222",
-     "ancNo": "22159",
-     "efYd": "20270101",
-     "kind": "타법개정"
-    }
-   ],
-   "changedAt": "2026-11-27"
+   "upcoming": [],
+   "changedAt": "2027-01-02"
   },
   "도시가스사업법 시행령": {
    "name": "도시가스사업법 시행령",
@@ -528,8 +521,5 @@
    "changedAt": "2026-12-04"
   }
  },
- "errors": {
-  "도시가스사업법": "<urlopen error [Errno 111] Connection refused>",
-  "수도법 시행규칙": "<urlopen error [Errno -3] Temporary failure in name resolution>"
- }
+ "errors": {}
 }
